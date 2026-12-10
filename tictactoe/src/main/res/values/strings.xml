@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Крестики-нолики: анализ</string>
+    <string name="hint">Расставьте X и 0 в клетках поля</string>
+    <string name="status_label">Статус:</string>
+
+    <string name="status_x_won" translatable="false">X won</string>
+    <string name="status_o_won" translatable="false">0 won</string>
+    <string name="status_draw" translatable="false">Draw</string>
+    <string name="status_invalid" translatable="false">Invalid</string>
+</resources>

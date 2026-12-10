@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Текстовый редактор</string>
+    <string name="hint">Введите текст</string>
+    <string name="words_label">Слов:</string>
+    <string name="save">Save</string>
+    <string name="load">Load</string>
+    <string name="clear">Clear</string>
+
+    <string name="unsaved_changes" translatable="false">Unsaved changes</string>
+    <string name="all_changes_saved" translatable="false">All changes saved</string>
+</resources>
